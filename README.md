@@ -10,6 +10,7 @@ composition for Vault.
 ## Stack contract
 
 - [Vault stack on Wodby](https://wodby.com/stacks/vault)
+- [Vault stack guide](https://wodby.com/docs/2.0/stacks/catalog/vault/)
 - [Browse Wodby application stacks](https://wodby.com/stacks)
 - [Wodby stack documentation](https://wodby.com/docs/2.0/stacks/)
 - [Stack manifest reference](https://wodby.com/docs/2.0/stacks/template/)
@@ -40,7 +41,7 @@ wodby stack validate-manifest stack.yml --org <org-id>
 
 Set the **Admin password** when you create the app. Vault initializes and unseals itself on the first deployment;
 sign in to the web UI at the `vault` service's HTTPS domain with the **Username** method, user `admin`. A KV version 2
-secrets engine is ready at `secret/`. See the [service README](https://github.com/wodby/service-vault#sign-in).
+secrets engine is ready at `secret/`. See the [Vault stack guide](https://wodby.com/docs/2.0/stacks/catalog/vault/).
 
 Vault unseals itself with a key Wodby keeps for the service, so it starts without manual unsealing. Wodby doesn't back
 up Vault: save Raft snapshots with `vault operator raft snapshot save`.

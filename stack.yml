@@ -2,6 +2,7 @@ name: vault
 title: Vault
 icon: vault
 category: networking
+docs: https://wodby.com/docs/2.0/stacks/catalog/vault/
 
 services:
 - name: vault
