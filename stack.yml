@@ -1,0 +1,14 @@
+name: vault
+title: Vault
+icon: vault
+category: networking
+
+services:
+- name: vault
+  title: Vault
+  service: vault
+  required: true
+  main: true
+  volumes:
+  - name: data
+    size: 5
