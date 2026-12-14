@@ -10,8 +10,8 @@ composition for Vault.
 ## Stack contract
 
 - [Vault stack on Wodby](https://wodby.com/stacks/vault)
-- [Vault stack guide](https://wodby.com/docs/2.0/stacks/catalog/vault/)
 - [Browse Wodby application stacks](https://wodby.com/stacks)
+- [Vault stack guide](https://wodby.com/docs/2.0/stacks/catalog/vault/)
 - [Wodby stack documentation](https://wodby.com/docs/2.0/stacks/)
 - [Stack manifest reference](https://wodby.com/docs/2.0/stacks/template/)
 
